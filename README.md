@@ -2,112 +2,66 @@
   <img src="boccha-ezgif.com-optimize.gif" width="100%" alt="Raj Intro"/>
 </div>
 
-&nbsp;
-
-**Build ExtendScript panels for After Effects that kill repetitive motion-design work.**
-
-Also do anime art + video editing (AMVs, manga edits) on the side.
-
-Self-taught, still figuring it out.
-
-&nbsp;
-## Featured Project
-### After Effects Workflow Tools
-Save hours of repetitive work with one-click utilities for motion design
-
-👉 [Check it out](https://github.com/Ayurax/after-effects-workflow-tools)
-
----
-## About me
-
-- Built ae-lyric-helper — automates lyric/subtitle timing in AE, no more manual keyframing
-- Learning JS mostly through building these tools, not tutorials
-- Also draw and edit anime content — different muscle, same "make the tedious part fast" instinct
-
-#### ⚙️ Tools & Stack
-
-<p align="left">
-<b>Development</b><br><br>
-
-<img src="https://skillicons.dev/icons?i=js" height="28"/>
-<img src="https://skillicons.dev/icons?i=python" height="28"/>
-<img src="https://skillicons.dev/icons?i=java" height="28"/>
-<img src="https://skillicons.dev/icons?i=cpp" height="28"/>
-<img src="https://skillicons.dev/icons?i=c" height="28"/>
-<img src="https://skillicons.dev/icons?i=mysql" height="28"/>
-<img src="https://skillicons.dev/icons?i=git" height="28"/>
-<img src="https://skillicons.dev/icons?i=github" height="28"/>
-
-</p>
-
 <br>
 
+**Building After Effects tools because I got tired of keyframing the same thing 400 times.**
+
+B.Tech IT student at PCCoE by day, editing AMVs and anime cuts on 8GB RAM by night. Self-taught, shipping things that solve my own headaches first.
+
+---
+
+### Featured Tooling
+
+#### ⚡ [after-effects-workflow-tools](https://github.com/Ayurax/after-effects-workflow-tools)
+One-click ExtendScript utilities for After Effects that turn tedious timeline grunt work into a single button press.
+
+#### 🎬 [ae-lyric-helper](https://github.com/Ayurax/ae-lyric-helper)
+ScriptUI panel for fast lyric and subtitle timing—built for editors who refuse to nudge layers frame-by-frame.
+
+---
+
+### What I Actually Do
+- **Automate editing friction:** ExtendScript panels, rotoscoping helpers, and workflow scripts built from real timeline pain
+- **Edit & draw:** Anime/AMV cuts, typography motion, and manga edits over at [`@ayurixrayu`](https://youtube.com/@ayurixrayu)
+- **Break things on 8GB RAM:** Optimizing heavy visual workflows so low-spec machines don't catch fire
+
+---
+
+### Stack & Tools
+
 <p align="left">
-<b>Creative Tools</b><br><br>
-
-<img src="https://skillicons.dev/icons?i=ae" height="28"/>
-<img src="https://img.icons8.com/color/48/adobe-photoshop.png" height="28"/>
-<img src="https://img.icons8.com/color/48/adobe-media-encoder.png" height="28"/>
-
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/After_Effects-161B22?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Photoshop-161B22?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Media_Encoder-161B22?style=flat-square"/>
 </p>
 
-#### Connect with me:
+### Elsewhere
 
 <p align="left">
-<a href="https://www.linkedin.com/in/raj-singhania-908aa12b2">
-<img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:rajsinghania811214@gmail.com?subject=Hello&body=Hi%20Raj,">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://x.com/ayu_rax">
-<img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=X&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/ayu_rax">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
-</a>
-
-<a href="https://youtube.com/@ayurixrayu">
-  <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/ayurax">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://youtube.com/@ayurixrayu">
+    <img src="https://img.shields.io/badge/YouTube-161B22?style=flat-square&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/ayu_rax">
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://x.com/ayu_rax">
+    <img src="https://img.shields.io/badge/X-161B22?style=flat-square&logo=x&logoColor=white"/>
+  </a>
+  <a href="mailto:rajsinghania811214@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
 </p>
-
----
-
-
-<p align="center">
-
-<p align="center">
-
-  <img width="300" src="https://github-readme-stats-beta-neon-84.vercel.app/api/top-langs/?username=Ayurax&layout=compact&theme=radical&hide_border=false&border_radius=15"/>
-</p>
-</p>
-
----
-## Activity Overview
-
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayurax&theme=github_dark"/>
-
-</p>
-
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=14&pause=2000&color=FFFFFF&center=true&vCenter=true&width=420&height=40&lines=Code.+Create.+Innovate."/>
-</p>
-
----
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Ayurax&label=Profile%20views&color=0e75b6&style=flat"/>
+  <img src="https://komarev.com/ghpvc/?username=Ayurax&label=Views&color=161B22&style=flat-square"/>
 </p>
-
-
-
