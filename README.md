@@ -4,9 +4,9 @@
 
 <br>
 
-**Building After Effects tools because I got tired of keyframing the same thing 400 times.**
+**Building After Effects and visual workflow tools because I got tired of doing repetitive timeline work 400 times by hand.**
 
-B.Tech IT student at PCCoE by day, editing AMVs and anime cuts on 8GB RAM by night. Self-taught, shipping things that solve my own headaches first.
+Editing AMVs and anime cuts on 8GB RAM by night, building scripts and tools to speed up the tedious parts. Self-taught, independent, shipping things that solve my own headaches first.
 
 ---
 
@@ -15,8 +15,8 @@ B.Tech IT student at PCCoE by day, editing AMVs and anime cuts on 8GB RAM by nig
 #### ⚡ [after-effects-workflow-tools](https://github.com/Ayurax/after-effects-workflow-tools)
 One-click ExtendScript utilities for After Effects that turn tedious timeline grunt work into a single button press.
 
-#### 🎬 [ae-lyric-helper](https://github.com/Ayurax/ae-lyric-helper)
-ScriptUI panel for fast lyric and subtitle timing—built for editors who refuse to nudge layers frame-by-frame.
+#### ✂️ [roto-studio](https://github.com/Ayurax/roto-studio)
+Local browser-based SAM 2 rotoscoping tool built for cleaner cutouts without paying a fortune or melting your workflow.
 
 ---
 
