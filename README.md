@@ -62,11 +62,6 @@ Local browser-based SAM 2 rotoscoping tool built for cleaner cutouts without pay
   </a>
 </p>
 
-<p align="center">
-  <a href="https://ayurax.github.io/particles/">
-    <img src="particles.webp" alt="Particle portrait, click for the interactive version" width="420">
-  </a>
-</p>
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Ayurax&label=Views&color=161B22&style=flat-square"/>
