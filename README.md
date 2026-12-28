@@ -62,7 +62,7 @@ Local browser-based SAM 2 rotoscoping tool built for cleaner cutouts without pay
   </a>
 </p>
 
-<img src="anime.webp" width="100%" alt="ASCII anime loop">
+<img src="anime_clear.webp" width="100%" alt="ASCII anime loop">
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Ayurax&label=Views&color=161B22&style=flat-square"/>
